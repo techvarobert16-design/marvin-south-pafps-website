@@ -1,0 +1,28 @@
+.DS_Store
+
+# Raw source videos kept locally after the deploy-ready copies were organized.
+/*.mp4
+
+# Local image extraction and pet-generation workspaces.
+/coffee-bean-pey-pet-run/
+/pixel-roborovski-hamster-pet-run/
+/roborovski-hamster-pet-run/
+
+# Only the product crops referenced by the live site are committed explicitly.
+/collage-separated-originals/*
+!/collage-separated-originals/23-cafe-essentials-card-original-crop.png
+/extracted-product-photos/*
+!/extracted-product-photos/05-south-pafps-paper-bag.png
+!/extracted-product-photos/06-open-food-packaging-box.png
+!/extracted-product-photos/07-south-pafps-stickers-labels.png
+!/extracted-product-photos/09-cup-carrier-tray-with-cups.png
+!/extracted-product-photos/10-individual-coffee-cups-set.png
+
+# Unused testimonial sources retained locally.
+/assets/testimonial-videos/video-*.mp4
+
+# Local integration source and unused design drafts are not public-site assets.
+/google-apps-script.gs
+/assets/design-panels/
+/assets/south-pafps-logo.jpg
+/assets/south-pafps-logo-original.jpg
